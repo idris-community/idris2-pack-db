@@ -241,7 +241,7 @@ packagePath = false
 [db.containers]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-containers"
-commit      = "2c72d4912cd8b72651161251c55822162d36b78d"
+commit      = "6e2dedcaa466808018e0a7accf81a7cddcd779ca"
 ipkg        = "containers.ipkg"
 packagePath = false
 
@@ -1565,7 +1565,7 @@ packagePath = false
 [db.tensortype]
 type        = "github"
 url         = "https://github.com/bgavran/TensorType"
-commit      = "7715491df8a38e121489187f0a2383523af69d47"
+commit      = "9f9127306ad3ad0ae8d1a954118a237385950672"
 ipkg        = "tensortype.ipkg"
 packagePath = false
 
