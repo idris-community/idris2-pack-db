@@ -241,7 +241,7 @@ packagePath = false
 [db.containers]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-containers"
-commit      = "6e2dedcaa466808018e0a7accf81a7cddcd779ca"
+commit      = "863db7bcd137d1391536106d4f63f50331f2874b"
 ipkg        = "containers.ipkg"
 packagePath = false
 
