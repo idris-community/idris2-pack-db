@@ -23,7 +23,11 @@ jobs:
       GOFLAGS: "-buildvcs=false"
     strategy:
       fail-fast: false
-    container: ghcr.io/idris-community/idris2-pack:latest
+    container:
+      image: ghcr.io/idris-community/idris2-pack:latest
+      credentials:
+         username: ${{ github.actor }}
+         password: ${{ secrets.DOCKER_PUSH_TOKEN }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
