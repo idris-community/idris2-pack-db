@@ -83,6 +83,12 @@ jobs:
     needs:
       - check_db
     steps:
+      - name: Log in to ghcr.io
+        uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.DOCKER_PUSH_TOKEN }}
       - name: Checkout pack-db
         uses: actions/checkout@v4
         with:
