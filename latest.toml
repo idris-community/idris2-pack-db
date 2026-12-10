@@ -197,7 +197,7 @@ packagePath = false
 [db.chem]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-chem"
-commit      = "87c69748f12e7e6400bad3d2298ba7fc3c5885aa"
+commit      = "b88848c6ad8dd6c6f859a7470541b7fee56265ee"
 ipkg        = "chem.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
@@ -205,7 +205,7 @@ test        = "test/test.ipkg"
 [db.chem-generators]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-chem"
-commit      = "87c69748f12e7e6400bad3d2298ba7fc3c5885aa"
+commit      = "b88848c6ad8dd6c6f859a7470541b7fee56265ee"
 ipkg        = "chem-generators/chem-generators.ipkg"
 packagePath = false
 
@@ -1183,7 +1183,7 @@ packagePath = false
 [db.pjrt-plugin-xla-cpu]
 type        = "github"
 url         = "https://codeberg.org/joelberkeley/spidr"
-commit      = "4135f5a0d4509344a1f72067ca064675f60ddbc4"
+commit      = "7c387008ea55c3cee03c1f645603fae73fc866c6"
 ipkg        = "pjrt-plugins/xla-cpu/pjrt-plugin-xla-cpu.ipkg"
 packagePath = false
 test        = "tutorials/how-to-run-a-tensor-program.ipkg"
@@ -1191,14 +1191,14 @@ test        = "tutorials/how-to-run-a-tensor-program.ipkg"
 [db.pjrt-plugin-xla-cuda]
 type        = "github"
 url         = "https://codeberg.org/joelberkeley/spidr"
-commit      = "4135f5a0d4509344a1f72067ca064675f60ddbc4"
+commit      = "7c387008ea55c3cee03c1f645603fae73fc866c6"
 ipkg        = "pjrt-plugins/xla-cuda/pjrt-plugin-xla-cuda.ipkg"
 packagePath = false
 
 [db.pjrt-plugin-xla-rocm]
 type        = "github"
 url         = "https://codeberg.org/joelberkeley/spidr"
-commit      = "4135f5a0d4509344a1f72067ca064675f60ddbc4"
+commit      = "7c387008ea55c3cee03c1f645603fae73fc866c6"
 ipkg        = "pjrt-plugins/xla-rocm/pjrt-plugin-xla-rocm.ipkg"
 packagePath = false
 
@@ -1352,7 +1352,7 @@ test        = "tests/tests.ipkg"
 [db.resource-pool]
 type        = "github"
 url         = "https://github.com/Matthew-Mosior/idris2-resource-pool"
-commit      = "c2b2b949b9e91a80dab6f8d9ceb6baa9f00f0275"
+commit      = "f6e017698b0f1336bf812fe8b2a1ef1eacfae82f"
 ipkg        = "resource-pool.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
@@ -1445,7 +1445,7 @@ test        = "tests/tests.ipkg"
 [db.spidr]
 type        = "github"
 url         = "https://codeberg.org/joelberkeley/spidr"
-commit      = "4135f5a0d4509344a1f72067ca064675f60ddbc4"
+commit      = "7c387008ea55c3cee03c1f645603fae73fc866c6"
 ipkg        = "spidr/spidr.ipkg"
 packagePath = false
 
