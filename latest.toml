@@ -1,7 +1,7 @@
 [idris2]
 url     = "https://github.com/idris-lang/Idris2"
 version = "0.8.0"
-commit  = "cecc1d5d9dfda1c976385da7a61c38da631f7b18"
+commit  = "c592ee92ac120249b023359a1be44b2f2933f256"
 
 [db.algdata]
 type        = "github"
@@ -197,7 +197,7 @@ packagePath = false
 [db.chem]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-chem"
-commit      = "b88848c6ad8dd6c6f859a7470541b7fee56265ee"
+commit      = "aa9b760128f0c0b3b438a1aba0b07b9e26c92b41"
 ipkg        = "chem.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
@@ -205,7 +205,7 @@ test        = "test/test.ipkg"
 [db.chem-generators]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-chem"
-commit      = "b88848c6ad8dd6c6f859a7470541b7fee56265ee"
+commit      = "aa9b760128f0c0b3b438a1aba0b07b9e26c92b41"
 ipkg        = "chem-generators/chem-generators.ipkg"
 packagePath = false
 
@@ -1050,14 +1050,14 @@ packagePath = false
 [db.pack]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "e4593aee5d399fe910bc5f277cf67e16a662d367"
+commit      = "591cbd2e4d0d47bd9e762af7904d60537e92efc8"
 ipkg        = "pack.ipkg"
 packagePath = false
 
 [db.pack-admin]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "e4593aee5d399fe910bc5f277cf67e16a662d367"
+commit      = "591cbd2e4d0d47bd9e762af7904d60537e92efc8"
 ipkg        = "pack-admin.ipkg"
 packagePath = false
 
