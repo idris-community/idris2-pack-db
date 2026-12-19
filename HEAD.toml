@@ -289,18 +289,6 @@ url    = "https://github.com/stefan-hoeck/idris2-dom"
 commit = "main"
 ipkg   = "dom.ipkg"
 
-[db.dom-mvc]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-dom-mvc"
-commit = "main"
-ipkg   = "dom-mvc.ipkg"
-
-[db.dom-mvc-extra]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-dom-mvc"
-commit = "main"
-ipkg   = "extra/dom-mvc-extra.ipkg"
-
 [db.dot-gv]
 type   = "github"
 url    = "https://github.com/CodingCellist/idris2-dot-parse"
@@ -312,12 +300,6 @@ type   = "github"
 url    = "https://github.com/JankaGramofonomanka/idris-dtypes"
 commit = "master"
 ipkg   = "dtypes.ipkg"
-
-[db.eff]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-eff"
-commit = "main"
-ipkg   = "eff.ipkg"
 
 [db.effect]
 type   = "github"
@@ -461,13 +443,6 @@ type   = "github"
 url    = "https://github.com/idris-community/idris2-getopts"
 commit = "main"
 ipkg   = "getopts.ipkg"
-
-[db.graph]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-graph"
-commit = "main"
-ipkg   = "graph.ipkg"
-test   = "test/test.ipkg"
 
 [db.golden-runner-helper]
 type   = "github"
@@ -932,13 +907,6 @@ commit = "main"
 ipkg   = "pretty-show.ipkg"
 test   = "test/test.ipkg"
 
-[db.prim]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-prim"
-commit = "main"
-ipkg   = "prim.ipkg"
-test   = "test/test.ipkg"
-
 [db.profiler]
 type   = "github"
 url    = "https://github.com/stefan-hoeck/idris2-profiler"
@@ -956,12 +924,6 @@ type   = "github"
 url    = "https://github.com/stefan-hoeck/idris2-quantifiers-extra"
 commit = "main"
 ipkg   = "quantifiers-extra.ipkg"
-
-[db.qutescript]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-qutescript"
-commit = "main"
-ipkg   = "qutescript.ipkg"
 
 [db.random-pure]
 type   = "git"
@@ -1008,27 +970,6 @@ url    = "https://github.com/buzden/idris2-regex"
 commit = "master"
 ipkg   = "regex.ipkg"
 test   = "tests/tests.ipkg"
-
-[db.rhone]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-rhone"
-commit = "main"
-ipkg   = "rhone.ipkg"
-test   = "test/test.ipkg"
-
-[db.rhone-js]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-rhone-js"
-commit = "main"
-ipkg   = "rhone-js.ipkg"
-
-[db.rio]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-rio"
-commit = "main"
-ipkg   = "rio.ipkg"
-test   = "test.ipkg"
-notice = "DEPRECATED. Package rio is no longer maintained. Consider using async for a much more powerful effect type"
 
 [db.scram]
 type   = "github"
@@ -1089,12 +1030,6 @@ url    = "https://github.com/stefan-hoeck/idris2-sqlite3"
 commit = "main"
 ipkg   = "sqlite3.ipkg"
 
-[db.sqlite3-rio]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-sqlite3"
-commit = "main"
-ipkg   = "sqlite3-rio/sqlite3-rio.ipkg"
-notice = "DEPRECATED. Use sqlite3-streams instead"
 
 [db.sqlite3-streams]
 type   = "github"
@@ -1390,18 +1325,6 @@ url    = "https://git.sr.ht/~janus/utf8"
 commit = "master"
 ipkg   = "utf8.ipkg"
 test   = "test/test.ipkg"
-
-[db.uv]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-uv"
-commit = "main"
-ipkg   = "uv.ipkg"
-
-[db.uv-data]
-type   = "github"
-url    = "https://github.com/stefan-hoeck/idris2-uv"
-commit = "main"
-ipkg   = "data/uv-data.ipkg"
 
 [db.webidl]
 type   = "github"
