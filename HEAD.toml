@@ -1491,3 +1491,9 @@ type   = "github"
 url    = "https://github.com/Matthew-Mosior/idris2-simd"
 commit = "main"
 ipkg   = "simd.ipkg"
+
+[db.openssl]
+type   = "github"
+url    = "https://github.com/Matthew-Mosior/idris2-openssl"
+commit = "main"
+ipkg   = "openssl.ipkg"
