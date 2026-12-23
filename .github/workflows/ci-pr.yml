@@ -66,6 +66,9 @@ jobs:
           apt-get install --yes binutils-gold
           # simd
           apt-get install --yes libsimde-dev
+          # openssl
+          apt-get install --yes pkg-config
+          apt-get install --yes libssl-dev
       - name: Use latest pack commit
         run: |
           /root/.local/bin/pack info
