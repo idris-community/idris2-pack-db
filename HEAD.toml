@@ -301,11 +301,11 @@ url    = "https://github.com/JankaGramofonomanka/idris-dtypes"
 commit = "master"
 ipkg   = "dtypes.ipkg"
 
-[db.effect]
-type   = "github"
-url    = "https://github.com/Russoul/Idris2-Effect"
-commit = "master"
-ipkg   = "effect.ipkg"
+# [db.effect]
+# type   = "github"
+# url    = "https://github.com/Russoul/Idris2-Effect"
+# commit = "master"
+# ipkg   = "effect.ipkg"
 
 [db.elab-pretty]
 type   = "git"
