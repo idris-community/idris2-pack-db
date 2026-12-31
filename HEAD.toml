@@ -1509,3 +1509,9 @@ type   = "github"
 url    = "https://github.com/Matthew-Mosior/idris2-nghttp2"
 commit = "main"
 ipkg   = "nghttp2-async/nghttp2-async.ipkg"
+
+[db.nghttp2-transport]
+type   = "github"
+url    = "https://github.com/Matthew-Mosior/idris2-nghttp2"
+commit = "main"
+ipkg   = "nghttp2-transport/nghttp2-transport.ipkg"
