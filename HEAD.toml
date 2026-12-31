@@ -1504,6 +1504,12 @@ url    = "https://github.com/Matthew-Mosior/idris2-async-transport"
 commit = "main"
 ipkg   = "async-transport/async-transport.ipkg"
 
+[db.async-transport-tls]
+type   = "github"
+url    = "https://github.com/Matthew-Mosior/idris2-async-transport"
+commit = "main"
+ipkg   = "async-transport-tls/async-transport-tls.ipkg"
+
 [db.nghttp2]
 type   = "github"
 url    = "https://github.com/Matthew-Mosior/idris2-nghttp2"
