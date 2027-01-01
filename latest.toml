@@ -96,6 +96,20 @@ commit      = "b92c3b6121de4e0a77712fd48cf49cae7ba180e1"
 ipkg        = "async-spec/async-spec.ipkg"
 packagePath = false
 
+[db.async-transport]
+type        = "github"
+url         = "https://github.com/Matthew-Mosior/idris2-async-transport"
+commit      = "7e78efedf93627889f0d00a40241c1c6b5bc75f9"
+ipkg        = "async-transport/async-transport.ipkg"
+packagePath = false
+
+[db.async-transport-tls]
+type        = "github"
+url         = "https://github.com/Matthew-Mosior/idris2-async-transport"
+commit      = "7e78efedf93627889f0d00a40241c1c6b5bc75f9"
+ipkg        = "async-transport-tls/async-transport-tls.ipkg"
+packagePath = false
+
 [db.barbies]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-barbies"
@@ -352,7 +366,7 @@ test        = "tests/tests.ipkg"
 [db.deptycheck]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "866ccad00497b9b25ccd87750bd88cd5ba44a0bd"
+commit      = "146bd8641690eb98ed02172e16d69b716978680e"
 ipkg        = "deptycheck.ipkg"
 packagePath = false
 
@@ -408,7 +422,7 @@ packagePath = false
 [db.elab-util-extra]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "866ccad00497b9b25ccd87750bd88cd5ba44a0bd"
+commit      = "146bd8641690eb98ed02172e16d69b716978680e"
 ipkg        = "elab-util-extra/elab-util-extra.ipkg"
 packagePath = false
 test        = "elab-util-extra/tests/tests.ipkg"
@@ -986,8 +1000,15 @@ packagePath = false
 [db.nghttp2]
 type        = "github"
 url         = "https://github.com/Matthew-Mosior/idris2-nghttp2"
-commit      = "a6e9c3bd5027358efd5779b83bce5cda879f21da"
+commit      = "a81b8d8947f05a826b2dc7ffa42056c250b76de3"
 ipkg        = "nghttp2/nghttp2.ipkg"
+packagePath = false
+
+[db.nghttp2-async]
+type        = "github"
+url         = "https://github.com/Matthew-Mosior/idris2-nghttp2"
+commit      = "a81b8d8947f05a826b2dc7ffa42056c250b76de3"
+ipkg        = "nghttp2-async/nghttp2-async.ipkg"
 packagePath = false
 
 [db.node]
@@ -1028,14 +1049,14 @@ packagePath = false
 [db.pack]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "ee50ee6ec43bf8bc3bb6fdbee3bd1f85119e4b14"
+commit      = "08b8f9d932f5c3cae2c77082f84b94eadf2792ff"
 ipkg        = "pack.ipkg"
 packagePath = false
 
 [db.pack-admin]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "ee50ee6ec43bf8bc3bb6fdbee3bd1f85119e4b14"
+commit      = "08b8f9d932f5c3cae2c77082f84b94eadf2792ff"
 ipkg        = "pack-admin.ipkg"
 packagePath = false
 
